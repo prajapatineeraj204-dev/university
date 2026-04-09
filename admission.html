@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - Unique Open University</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html"><img src="images/logo.png" alt="UOU Logo" class="img-fluid    "></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="admission.html">Apply Now</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Academics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admission.html">Admissions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#fees">Fees</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#events">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1552664226-7debf32583ce?q=80&w=1920&auto=format&fit=crop&ixlib=rb-4.0.3');">
+        <div class="page-banner-overlay"></div>
+        <div class="page-banner-content">
+            <h1>Admissions</h1>
+            <p class="lead">Start your journey with Unique Open University.</p>
+            <div class="breadcrumb-banner">
+                <a href="index.html">Home</a>
+                <span class="text-white mx-2">→</span>
+                <span class="text-white">Admissions</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Steps -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold text-primary mb-5">Admission Process</h2>
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <div class="step-circle mb-3">1</div>
+                    <h5>Apply Online</h5>
+                    <p>Fill out the application form</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="step-circle mb-3">2</div>
+                    <h5>Submit Documents</h5>
+                    <p>Upload required documents</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="step-circle mb-3">3</div>
+                    <h5>Review</h5>
+                    <p>Application review process</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="step-circle mb-3">4</div>
+                    <h5>Admission</h5>
+                    <p>Receive admission decision</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h2 class="text-center fw-bold text-primary mb-4">Apply Now</h2>
+
+                    <!-- Step Indicators -->
+                    <div class="step-indicators mb-4">
+                        <div class="step-indicator active" data-step="1">
+                            <span class="step-number">1</span>
+                            <span class="step-label">Course Selection</span>
+                        </div>
+                        <div class="step-indicator" data-step="2">
+                            <span class="step-number">2</span>
+                            <span class="step-label">Registration</span>
+                        </div>
+                        <div class="step-indicator" data-step="3">
+                            <span class="step-number">3</span>
+                            <span class="step-label">Personal Details</span>
+                        </div>
+                        <div class="step-indicator" data-step="4">
+                            <span class="step-number">4</span>
+                            <span class="step-label">Academic Details</span>
+                        </div>
+                        <div class="step-indicator" data-step="5">
+                            <span class="step-number">5</span>
+                            <span class="step-label">Documents</span>
+                        </div>
+                        <div class="step-indicator" data-step="6">
+                            <span class="step-number">6</span>
+                            <span class="step-label">Confirmation</span>
+                        </div>
+                        <div class="step-indicator" data-step="7">
+                            <span class="step-number">7</span>
+                            <span class="step-label">Payment</span>
+                        </div>
+                        <div class="step-indicator" data-step="8">
+                            <span class="step-number">8</span>
+                            <span class="step-label">Submission</span>
+                        </div>
+                    </div>
+
+                    <!-- Multi-Step Form -->
+                    <div class="admission-form-container">
+                        <form id="admissionForm">
+
+                            <!-- Step 1: Course Selection -->
+                            <div class="form-step" id="step1">
+                                <h4 class="step-title">Step 1: Course Selection</h4>
+                                <div class="mb-3">
+                                    <label for="courseSelect" class="form-label">Select Your Course</label>
+                                    <select class="form-select" id="courseSelect" required>
+                                        <option value="">Choose a course...</option>
+                                        <option value="cs">Bachelor of Computer Science</option>
+                                        <option value="business">Master of Business Administration</option>
+                                        <option value="data">Data Science Certification</option>
+                                        <option value="web">Web Development Diploma</option>
+                                        <option value="ai">AI & Machine Learning</option>
+                                        <option value="cyber">Cybersecurity</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Step 2: Registration -->
+                            <div class="form-step d-none" id="step2">
+                                <h4 class="step-title">Step 2: Registration</h4>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="fullName" class="form-label">Full Name</label>
+                                        <input type="text" class="form-control" id="fullName" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="regEmail" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="regEmail" required>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="mobile" class="form-label">Mobile Number</label>
+                                        <input type="tel" class="form-control" id="mobile" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="password" class="form-label">Password</label>
+                                        <input type="password" class="form-control" id="password" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step 3: Personal Details -->
+                            <div class="form-step d-none" id="step3">
+                                <h4 class="step-title">Step 3: Personal Details</h4>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="dob" class="form-label">Date of Birth</label>
+                                        <input type="date" class="form-control" id="dob" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="gender" class="form-label">Gender</label>
+                                        <select class="form-select" id="gender" required>
+                                            <option value="">Select Gender</option>
+                                            <option value="male">Male</option>
+                                            <option value="female">Female</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="address" class="form-label">Address</label>
+                                    <textarea class="form-control" id="address" rows="3" required></textarea>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="category" class="form-label">Category</label>
+                                    <select class="form-select" id="category" required>
+                                        <option value="">Select Category</option>
+                                        <option value="general">General</option>
+                                        <option value="obc">OBC</option>
+                                        <option value="sc">SC</option>
+                                        <option value="st">ST</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Step 4: Academic Details -->
+                            <div class="form-step d-none" id="step4">
+                                <h4 class="step-title">Step 4: Academic Details</h4>
+                                <div class="alert alert-info">
+                                    <strong>Note:</strong> You can add multiple academic qualifications. At least one is required.
+                                </div>
+                                <div id="academicContainer">
+                                    <div class="academic-entry border rounded p-3 mb-3">
+                                        <div class="d-flex justify-content-between align-items-center mb-3">
+                                            <h6 class="mb-0">Qualification 1</h6>
+                                            <button type="button" class="btn btn-sm btn-outline-danger remove-academic" disabled>Remove</button>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Qualification</label>
+                                                <select class="form-select qualification" required>
+                                                    <option value="">Select Qualification</option>
+                                                    <option value="10th">10th Standard</option>
+                                                    <option value="12th">12th Standard</option>
+                                                    <option value="diploma">Diploma</option>
+                                                    <option value="bachelor">Bachelor's Degree</option>
+                                                    <option value="master">Master's Degree</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Board/University</label>
+                                                <input type="text" class="form-control board" required>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Percentage/CGPA</label>
+                                                <input type="text" class="form-control percentage" required>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Passing Year</label>
+                                                <input type="number" class="form-control passing-year" min="2000" max="2026" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-outline-primary" id="addAcademic">+ Add Another Qualification</button>
+                            </div>
+
+                            <!-- Step 5: Document Upload -->
+                            <div class="form-step d-none" id="step5">
+                                <h4 class="step-title">Step 5: Document Upload</h4>
+                                <div class="alert alert-info">
+                                    <strong>Requirements:</strong> JPG/PNG/PDF files only, Maximum 2MB each. You can upload multiple documents.
+                                </div>
+                                <div id="documentContainer">
+                                    <div class="document-entry border rounded p-3 mb-3">
+                                        <div class="d-flex justify-content-between align-items-center mb-3">
+                                            <h6 class="mb-0">Document 1</h6>
+                                            <button type="button" class="btn btn-sm btn-outline-danger remove-document" disabled>Remove</button>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Document Type</label>
+                                                <select class="form-select document-type" required>
+                                                    <option value="">Select Document Type</option>
+                                                    <option value="photo">Passport Photo</option>
+                                                    <option value="signature">Signature</option>
+                                                    <option value="marksheet">Marksheet</option>
+                                                    <option value="id-proof">ID Proof (Aadhar/Passport/DL)</option>
+                                                    <option value="certificate">Certificate</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Upload File</label>
+                                                <input type="file" class="form-control document-file" accept=".jpg,.jpeg,.png,.pdf" required>
+                                                <div class="form-text">JPG/PNG/PDF, Max 2MB</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-outline-primary" id="addDocument">+ Add Another Document</button>
+                            </div>
+
+                            <!-- Step 6: Course Confirmation -->
+                            <div class="form-step d-none" id="step6">
+                                <h4 class="step-title">Step 6: Course Confirmation</h4>
+                                <div class="confirmation-card">
+                                    <h5>Selected Course: <span id="confirmCourse"></span></h5>
+                                    <p><strong>Duration:</strong> <span id="confirmDuration"></span></p>
+                                    <p><strong>Fees:</strong> <span id="confirmFees"></span></p>
+                                    <div class="alert alert-success">
+                                        Please review your course details and proceed to payment.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step 7: Payment -->
+                            <div class="form-step d-none" id="step7">
+                                <h4 class="step-title">Step 7: Payment</h4>
+                                <div class="payment-section">
+                                    <div class="payment-amount mb-4">
+                                        <h5>Total Amount: <span id="paymentAmount">$500</span></h5>
+                                    </div>
+                                    <div class="payment-methods">
+                                        <div class="payment-method active" data-method="card">
+                                            <i class="fas fa-credit-card"></i> Credit/Debit Card
+                                        </div>
+                                        <div class="payment-method" data-method="upi">
+                                            <i class="fas fa-mobile-alt"></i> UPI
+                                        </div>
+                                        <div class="payment-method" data-method="netbanking">
+                                            <i class="fas fa-university"></i> Net Banking
+                                        </div>
+                                    </div>
+                                    <div class="payment-form mt-4">
+                                        <div id="cardForm">
+                                            <div class="row">
+                                                <div class="col-md-12 mb-3">
+                                                    <label for="cardNumber" class="form-label">Card Number</label>
+                                                    <input type="text" class="form-control" id="cardNumber" placeholder="1234 5678 9012 3456">
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-6 mb-3">
+                                                    <label for="expiry" class="form-label">Expiry Date</label>
+                                                    <input type="text" class="form-control" id="expiry" placeholder="MM/YY">
+                                                </div>
+                                                <div class="col-md-6 mb-3">
+                                                    <label for="cvv" class="form-label">CVV</label>
+                                                    <input type="text" class="form-control" id="cvv" placeholder="123">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div id="upiForm" class="d-none">
+                                            <div class="mb-3">
+                                                <label for="upiId" class="form-label">UPI ID</label>
+                                                <input type="text" class="form-control" id="upiId" placeholder="yourname@upi">
+                                            </div>
+                                        </div>
+                                        <div id="netbankingForm" class="d-none">
+                                            <div class="mb-3">
+                                                <label for="bankSelect" class="form-label">Select Bank</label>
+                                                <select class="form-select" id="bankSelect">
+                                                    <option value="">Choose your bank</option>
+                                                    <option value="sbi">State Bank of India</option>
+                                                    <option value="hdfc">HDFC Bank</option>
+                                                    <option value="icici">ICICI Bank</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step 8: Final Submission -->
+                            <div class="form-step d-none" id="step8">
+                                <h4 class="step-title">Step 8: Final Submission</h4>
+                                <div class="text-center">
+                                    <div class="success-icon mb-3">
+                                        <i class="fas fa-check-circle text-success" style="font-size: 4rem;"></i>
+                                    </div>
+                                    <h5 class="text-success">Application Submitted Successfully!</h5>
+                                    <p>Your Application ID: <strong id="applicationId"></strong></p>
+                                    <div class="alert alert-info">
+                                        A confirmation email has been sent to your registered email address.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Navigation Buttons -->
+                            <div class="form-navigation mt-4">
+                                <button type="button" class="btn btn-secondary" id="prevBtn" disabled>Previous</button>
+                                <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+                                <button type="button" class="btn btn-success d-none" id="payBtn">Proceed to Payment</button>
+                                <button type="button" class="btn btn-success d-none" id="submitBtn">Submit Application</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h5>UOU</h5>
+                    <p>Empowering education worldwide.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">Home</a></li>
+                        <li><a href="about.html" class="text-white">About</a></li>
+                        <li><a href="courses.html" class="text-white">Courses</a></li>
+                        <li><a href="contact.html" class="text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>About Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">Mission</a></li>
+                        <li><a href="#" class="text-white">Vision</a></li>
+                        <li><a href="#" class="text-white">Leadership</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Recent Posts</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">New Programs</a></li>
+                        <li><a href="#" class="text-white">Student Success</a></li>
+                        <li><a href="#" class="text-white">Events</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Contact: info@uou.edu | +1 234 567 890</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>&copy; 2023 Unique Open University. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        // Multi-Step Form Logic
+        class AdmissionForm {
+            constructor() {
+                this.currentStep = 1;
+                this.totalSteps = 8;
+                this.formData = {};
+                this.applicationId = null;
+
+                this.init();
+            }
+
+            init() {
+                this.bindEvents();
+                this.updateUI();
+            }
+
+            bindEvents() {
+                // Navigation buttons
+                document.getElementById('nextBtn').addEventListener('click', () => this.nextStep());
+                document.getElementById('prevBtn').addEventListener('click', () => this.prevStep());
+                document.getElementById('payBtn').addEventListener('click', () => this.processPayment());
+                document.getElementById('submitBtn').addEventListener('click', () => this.submitApplication());
+
+                // Course selection
+                document.getElementById('courseSelect').addEventListener('change', (e) => {
+                    this.formData.course = e.target.value;
+                    this.updateCourseDetails();
+                });
+
+                // Payment method selection
+                document.querySelectorAll('.payment-method').forEach(method => {
+                    method.addEventListener('click', () => this.selectPaymentMethod(method));
+                });
+
+                // File validation
+                document.addEventListener('change', (e) => {
+                    if (e.target.classList.contains('document-file')) {
+                        this.validateFile(e.target);
+                    }
+                });
+
+                // Add/Remove academic entries
+                document.getElementById('addAcademic').addEventListener('click', () => this.addAcademicEntry());
+
+                // Add/Remove document entries
+                document.getElementById('addDocument').addEventListener('click', () => this.addDocumentEntry());
+
+                // Event delegation for remove buttons
+                document.addEventListener('click', (e) => {
+                    if (e.target.classList.contains('remove-academic')) {
+                        this.removeAcademicEntry(e.target);
+                    } else if (e.target.classList.contains('remove-document')) {
+                        this.removeDocumentEntry(e.target);
+                    }
+                });
+            }
+
+            nextStep() {
+                if (this.validateCurrentStep()) {
+                    this.saveCurrentStepData();
+                    if (this.currentStep < this.totalSteps) {
+                        this.currentStep++;
+                        this.updateUI();
+                    }
+                }
+            }
+
+            prevStep() {
+                if (this.currentStep > 1) {
+                    this.currentStep--;
+                    this.updateUI();
+                }
+            }
+
+            validateCurrentStep() {
+                const stepElement = document.getElementById(`step${this.currentStep}`);
+                let isValid = true;
+
+                if (this.currentStep === 4) {
+                    // Validate academic details
+                    const academicEntries = stepElement.querySelectorAll('.academic-entry');
+                    academicEntries.forEach(entry => {
+                        const requiredFields = entry.querySelectorAll('[required]');
+                        requiredFields.forEach(field => {
+                            if (!field.value.trim()) {
+                                field.classList.add('is-invalid');
+                                isValid = false;
+                            } else {
+                                field.classList.remove('is-invalid');
+                                field.classList.add('is-valid');
+                            }
+                        });
+                    });
+                    if (academicEntries.length === 0) isValid = false;
+                } else if (this.currentStep === 5) {
+                    // Validate documents
+                    const documentEntries = stepElement.querySelectorAll('.document-entry');
+                    documentEntries.forEach(entry => {
+                        const requiredFields = entry.querySelectorAll('[required]');
+                        requiredFields.forEach(field => {
+                            if (!field.value.trim()) {
+                                field.classList.add('is-invalid');
+                                isValid = false;
+                            } else {
+                                field.classList.remove('is-invalid');
+                                field.classList.add('is-valid');
+                            }
+                        });
+                        // Check file
+                        const fileInput = entry.querySelector('.document-file');
+                        if (!fileInput.files[0]) {
+                            fileInput.classList.add('is-invalid');
+                            isValid = false;
+                        } else {
+                            fileInput.classList.remove('is-invalid');
+                            fileInput.classList.add('is-valid');
+                        }
+                    });
+                    if (documentEntries.length === 0) isValid = false;
+                } else {
+                    // Default validation for other steps
+                    const requiredFields = stepElement.querySelectorAll('[required]');
+                    requiredFields.forEach(field => {
+                        if (!field.value.trim()) {
+                            field.classList.add('is-invalid');
+                            isValid = false;
+                        } else {
+                            field.classList.remove('is-invalid');
+                            field.classList.add('is-valid');
+                        }
+                    });
+
+                    // Additional validations
+                    if (this.currentStep === 2) {
+                        isValid = this.validateRegistration() && isValid;
+                    }
+                }
+
+                return isValid;
+            }
+
+            validateRegistration() {
+                const email = document.getElementById('regEmail').value;
+                const mobile = document.getElementById('mobile').value;
+
+                // Email validation
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    document.getElementById('regEmail').classList.add('is-invalid');
+                    return false;
+                }
+
+                // Mobile validation (10 digits)
+                const mobileRegex = /^\d{10}$/;
+                if (!mobileRegex.test(mobile)) {
+                    document.getElementById('mobile').classList.add('is-invalid');
+                    return false;
+                }
+
+                return true;
+            }
+
+            validateFile(input) {
+                const file = input.files[0];
+                if (file) {
+                    if (file.size > 2 * 1024 * 1024) {
+                        alert('File size must be less than 2MB');
+                        input.value = '';
+                    }
+
+                    const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'application/pdf'];
+                    if (!allowedTypes.includes(file.type)) {
+                        alert('Only JPG, PNG, and PDF files are allowed');
+                        input.value = '';
+                    }
+                }
+            }
+
+            saveCurrentStepData() {
+                const stepElement = document.getElementById(`step${this.currentStep}`);
+                const inputs = stepElement.querySelectorAll('input:not([type="file"]), select, textarea');
+
+                inputs.forEach(input => {
+                    this.formData[input.id] = input.value;
+                });
+
+                // Handle multiple academic entries
+                if (this.currentStep === 4) {
+                    this.formData.academicDetails = [];
+                    const academicEntries = stepElement.querySelectorAll('.academic-entry');
+                    academicEntries.forEach(entry => {
+                        const academicData = {
+                            qualification: entry.querySelector('.qualification').value,
+                            board: entry.querySelector('.board').value,
+                            percentage: entry.querySelector('.percentage').value,
+                            passingYear: entry.querySelector('.passing-year').value
+                        };
+                        this.formData.academicDetails.push(academicData);
+                    });
+                }
+
+                // Handle multiple documents
+                if (this.currentStep === 5) {
+                    this.formData.documents = [];
+                    const documentEntries = stepElement.querySelectorAll('.document-entry');
+                    documentEntries.forEach(entry => {
+                        const fileInput = entry.querySelector('.document-file');
+                        const documentData = {
+                            type: entry.querySelector('.document-type').value,
+                            file: fileInput.files[0]
+                        };
+                        this.formData.documents.push(documentData);
+                    });
+                }
+
+                // Handle file uploads for other steps
+                const fileInputs = stepElement.querySelectorAll('input[type="file"]:not(.document-file)');
+                fileInputs.forEach(input => {
+                    if (input.files[0]) {
+                        this.formData[input.id] = input.files[0];
+                    }
+                });
+            }
+
+            updateCourseDetails() {
+                const courseDetails = {
+                    'cs': { name: 'Bachelor of Computer Science', duration: '4 Years', fees: '$500/semester' },
+                    'business': { name: 'Master of Business Administration', duration: '2 Years', fees: '$600/semester' },
+                    'data': { name: 'Data Science Certification', duration: '6 Months', fees: '$300/course' },
+                    'web': { name: 'Web Development Diploma', duration: '1 Year', fees: '$400/course' },
+                    'ai': { name: 'AI & Machine Learning', duration: '8 Months', fees: '$350/course' },
+                    'cyber': { name: 'Cybersecurity', duration: '1 Year', fees: '$450/course' }
+                };
+
+                const course = courseDetails[this.formData.course];
+                if (course) {
+                    document.getElementById('confirmCourse').textContent = course.name;
+                    document.getElementById('confirmDuration').textContent = course.duration;
+                    document.getElementById('confirmFees').textContent = course.fees;
+                    document.getElementById('paymentAmount').textContent = course.fees;
+                }
+            }
+
+            selectPaymentMethod(methodElement) {
+                document.querySelectorAll('.payment-method').forEach(method => {
+                    method.classList.remove('active');
+                });
+                methodElement.classList.add('active');
+
+                // Show corresponding form
+                document.getElementById('cardForm').classList.add('d-none');
+                document.getElementById('upiForm').classList.add('d-none');
+                document.getElementById('netbankingForm').classList.add('d-none');
+
+                const method = methodElement.dataset.method;
+                if (method === 'card') {
+                    document.getElementById('cardForm').classList.remove('d-none');
+                } else if (method === 'upi') {
+                    document.getElementById('upiForm').classList.remove('d-none');
+                } else if (method === 'netbanking') {
+                    document.getElementById('netbankingForm').classList.remove('d-none');
+                }
+            }
+
+            processPayment() {
+                // Simulate payment processing
+                const payBtn = document.getElementById('payBtn');
+                payBtn.disabled = true;
+                payBtn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status"></span> Processing...';
+
+                setTimeout(() => {
+                    // Simulate successful payment
+                    this.formData.transactionId = 'TXN' + Date.now();
+                    payBtn.innerHTML = 'Payment Successful!';
+                    payBtn.classList.remove('btn-primary');
+                    payBtn.classList.add('btn-success');
+
+                    setTimeout(() => {
+                        this.currentStep = 8;
+                        this.updateUI();
+                        this.generateApplicationId();
+                    }, 1000);
+                }, 2000);
+            }
+
+            generateApplicationId() {
+                const year = new Date().getFullYear();
+                const randomNum = Math.floor(1000 + Math.random() * 9000);
+                this.applicationId = `UOU${year}-${randomNum}`;
+                document.getElementById('applicationId').textContent = this.applicationId;
+
+                // Simulate email sending
+                this.sendConfirmationEmail();
+            }
+
+            sendConfirmationEmail() {
+                // Simulate email sending
+                console.log('Confirmation email sent to:', this.formData.regEmail);
+                console.log('Application ID:', this.applicationId);
+            }
+
+            addAcademicEntry() {
+                const container = document.getElementById('academicContainer');
+                const entries = container.querySelectorAll('.academic-entry');
+                const entryCount = entries.length + 1;
+
+                const newEntry = document.createElement('div');
+                newEntry.className = 'academic-entry border rounded p-3 mb-3';
+                newEntry.innerHTML = `
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h6 class="mb-0">Qualification ${entryCount}</h6>
+                        <button type="button" class="btn btn-sm btn-outline-danger remove-academic">Remove</button>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Qualification</label>
+                            <select class="form-select qualification" required>
+                                <option value="">Select Qualification</option>
+                                <option value="10th">10th Standard</option>
+                                <option value="12th">12th Standard</option>
+                                <option value="diploma">Diploma</option>
+                                <option value="bachelor">Bachelor's Degree</option>
+                                <option value="master">Master's Degree</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Board/University</label>
+                            <input type="text" class="form-control board" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Percentage/CGPA</label>
+                            <input type="text" class="form-control percentage" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Passing Year</label>
+                            <input type="number" class="form-control passing-year" min="2000" max="2026" required>
+                        </div>
+                    </div>
+                `;
+
+                container.appendChild(newEntry);
+                this.updateRemoveButtons('academic');
+            }
+
+            removeAcademicEntry(button) {
+                const entry = button.closest('.academic-entry');
+                entry.remove();
+                this.updateQualificationNumbers('academic');
+                this.updateRemoveButtons('academic');
+            }
+
+            addDocumentEntry() {
+                const container = document.getElementById('documentContainer');
+                const entries = container.querySelectorAll('.document-entry');
+                const entryCount = entries.length + 1;
+
+                const newEntry = document.createElement('div');
+                newEntry.className = 'document-entry border rounded p-3 mb-3';
+                newEntry.innerHTML = `
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h6 class="mb-0">Document ${entryCount}</h6>
+                        <button type="button" class="btn btn-sm btn-outline-danger remove-document">Remove</button>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Document Type</label>
+                            <select class="form-select document-type" required>
+                                <option value="">Select Document Type</option>
+                                <option value="photo">Passport Photo</option>
+                                <option value="signature">Signature</option>
+                                <option value="marksheet">Marksheet</option>
+                                <option value="id-proof">ID Proof (Aadhar/Passport/DL)</option>
+                                <option value="certificate">Certificate</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Upload File</label>
+                            <input type="file" class="form-control document-file" accept=".jpg,.jpeg,.png,.pdf" required>
+                            <div class="form-text">JPG/PNG/PDF, Max 2MB</div>
+                        </div>
+                    </div>
+                `;
+
+                container.appendChild(newEntry);
+                this.updateRemoveButtons('document');
+            }
+
+            removeDocumentEntry(button) {
+                const entry = button.closest('.document-entry');
+                entry.remove();
+                this.updateDocumentNumbers('document');
+                this.updateRemoveButtons('document');
+            }
+
+            updateQualificationNumbers(type) {
+                const container = document.getElementById('academicContainer');
+                const entries = container.querySelectorAll('.academic-entry');
+                entries.forEach((entry, index) => {
+                    const title = entry.querySelector('h6');
+                    title.textContent = `Qualification ${index + 1}`;
+                });
+            }
+
+            updateDocumentNumbers(type) {
+                const container = document.getElementById('documentContainer');
+                const entries = container.querySelectorAll('.document-entry');
+                entries.forEach((entry, index) => {
+                    const title = entry.querySelector('h6');
+                    title.textContent = `Document ${index + 1}`;
+                });
+            }
+
+            updateRemoveButtons(type) {
+                const container = document.getElementById(`${type}Container`);
+                const entries = container.querySelectorAll(`.${type}-entry`);
+                const removeButtons = container.querySelectorAll(`.remove-${type}`);
+
+                // Enable/disable remove buttons based on count
+                removeButtons.forEach((button, index) => {
+                    button.disabled = entries.length <= 1;
+                });
+            }
+
+            submitApplication() {
+                // Final submission
+                this.formData.applicationId = this.applicationId;
+                this.formData.submissionDate = new Date().toISOString();
+
+                // Save to localStorage (in real app, send to server)
+                localStorage.setItem('application_' + this.applicationId, JSON.stringify(this.formData));
+
+                alert('Application submitted successfully! Check your email for confirmation.');
+
+                // Reset form
+                setTimeout(() => {
+                    window.location.reload();
+                }, 2000);
+            }
+
+            updateUI() {
+                // Update step indicators
+                document.querySelectorAll('.step-indicator').forEach((indicator, index) => {
+                    const stepNum = index + 1;
+                    indicator.classList.remove('active', 'completed');
+
+                    if (stepNum === this.currentStep) {
+                        indicator.classList.add('active');
+                    } else if (stepNum < this.currentStep) {
+                        indicator.classList.add('completed');
+                    }
+                });
+
+                // Show current step
+                document.querySelectorAll('.form-step').forEach(step => {
+                    step.classList.add('d-none');
+                });
+                document.getElementById(`step${this.currentStep}`).classList.remove('d-none');
+
+                // Update navigation buttons
+                const prevBtn = document.getElementById('prevBtn');
+                const nextBtn = document.getElementById('nextBtn');
+                const payBtn = document.getElementById('payBtn');
+                const submitBtn = document.getElementById('submitBtn');
+
+                prevBtn.disabled = this.currentStep === 1;
+                nextBtn.classList.toggle('d-none', this.currentStep >= 6);
+                payBtn.classList.toggle('d-none', this.currentStep !== 6);
+                submitBtn.classList.toggle('d-none', this.currentStep !== 7);
+
+                // Update button text
+                if (this.currentStep === 5) {
+                    nextBtn.textContent = 'Review & Confirm';
+                } else if (this.currentStep === 6) {
+                    payBtn.textContent = 'Proceed to Payment';
+                } else {
+                    nextBtn.textContent = 'Next';
+                }
+            }
+        }
+
+        // Initialize the form when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            new AdmissionForm();
+        });
+    </script>
+</body>
+</html>
